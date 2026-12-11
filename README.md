@@ -21,7 +21,7 @@ https://github.com/mohamedoulmkadem2007-ops/miniprojet-jee-salle-de-sport
 - JDK 17
 - Eclipse Enterprise Java / Web Tools
 - Apache Tomcat 10.x
-- MySQL 8.x (MariaDB de XAMPP convient pour le développement local)
+- MySQL 8.x 
 
 ## Base de données
 
