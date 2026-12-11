@@ -31,6 +31,8 @@ https://github.com/mohamedoulmkadem2007-ops/miniprojet-jee-salle-de-sport
 4. Dans `src/main/webapp/META-INF/context.xml`, ajouter localement les paramètres username et password de cet utilisateur. Ne committer jamais ces valeurs.
 5. Exécuter `sql/data.sql` pour charger dix adhérents, abonnements, séances et réservations.
 
+Pour une base existante créée avec une ancienne version, exécuter une fois `sql/migration_abonnement_type.sql` afin d'autoriser les noms d'abonnement personnalisés.
+
 Les fichiers ne contiennent pas de mot de passe de base de données. Ne publiez pas votre mot de passe local dans Git.
 
 ## Import et lancement dans Eclipse

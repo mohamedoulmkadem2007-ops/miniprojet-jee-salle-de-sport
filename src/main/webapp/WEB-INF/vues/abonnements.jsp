@@ -13,7 +13,7 @@
 <form method="post" action="${pageContext.request.contextPath}/app/enregistrerAbonnement">
 <input type="hidden" name="id" value="<c:out value='${abonnementModifie.id}'/>">
 <label>Adhérent<select name="membreId" required><c:forEach var="m" items="${membres}"><option value="${m.id}"><c:out value="${m.prenom}"/> <c:out value="${m.nom}"/></option></c:forEach></select></label>
-<label>Formule<select name="type" required><option>Mensuel</option><option>Trimestriel</option><option>Annuel</option></select></label>
+<label>Nom de l'abonnement<input type="text" name="type" required maxlength="60" value="<c:out value='${abonnementModifie.type}'/>" placeholder="Ex. Boxe + musculation"></label>
 <label>Date de début<input type="date" name="dateDebut" required value="<c:out value='${abonnementModifie.dateDebut}'/>"></label>
 <label>Date de fin<input type="date" name="dateFin" required value="<c:out value='${abonnementModifie.dateFin}'/>"></label>
 <label>Prix (DH)<input type="number" name="prix" min="0" step="0.01" required value="<c:out value='${abonnementModifie.prix}'/>"></label>

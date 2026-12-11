@@ -32,7 +32,7 @@ public class ClubService {
     public void supprimerSeance(int id)throws SQLException{seances.supprimer(id);}
 
     public void enregistrerAbonnement(Abonnement a)throws SQLException{
-        if(a.getMembreId()<1||a.getType()==null||!List.of("Mensuel","Trimestriel","Annuel").contains(a.getType()))throw new IllegalArgumentException("Vérifiez l'adhérent et le type d'abonnement.");
+        if(a.getMembreId()<1||a.getType()==null||a.getType().isBlank()||a.getType().trim().length()>60)throw new IllegalArgumentException("Vérifiez l'adhérent et le nom de l'abonnement (60 caractères maximum).");
         LocalDate debut=LocalDate.parse(a.getDateDebut()),fin=LocalDate.parse(a.getDateFin());
         if(fin.isBefore(debut)||a.getPrix()<0)throw new IllegalArgumentException("La date de fin doit suivre la date de début et le prix doit être positif.");
         abonnements.enregistrer(a);

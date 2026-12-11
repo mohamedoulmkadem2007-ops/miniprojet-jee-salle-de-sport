@@ -23,7 +23,7 @@ CREATE TABLE IF NOT EXISTS membre (
 CREATE TABLE IF NOT EXISTS abonnement (
   id INT AUTO_INCREMENT PRIMARY KEY,
   membre_id INT NOT NULL,
-  type ENUM('Mensuel','Trimestriel','Annuel') NOT NULL,
+  type VARCHAR(60) NOT NULL,
   date_debut DATE NOT NULL,
   date_fin DATE NOT NULL,
   prix DECIMAL(8,2) NOT NULL CHECK (prix >= 0),
